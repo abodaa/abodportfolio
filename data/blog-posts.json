@@ -1,0 +1,35 @@
+[
+  {
+    "slug": "qa-lessons-from-fintech-mpesa",
+    "title": "Lessons from Leading QA on High-Stakes Fintech Apps",
+    "excerpt": "How risk-based testing, Postman API validation, and cross-platform checks keep M-PESA and banking super apps reliable at scale.",
+    "date": "November 2026",
+    "readingTime": "5 min read",
+    "tags": ["QA Engineering", "Fintech", "Postman"],
+    "status": "published",
+    "createdAt": "2026-11-15T10:00:00.000Z",
+    "markdown": "Testing financial applications is fundamentally different from testing standard content websites. When real transactions, P2P/B2B wallets, USSD channels, and regulatory audits are on the line, a missed edge case directly impacts user trust.\n\nLeading QA on Safaricom's M-PESA Ethiopia platform and the Dashen Bank Super App taught me that great QA is not a final gate at the end of a sprint—it is a data-driven discipline spanning strategy, automation, and cross-team triage.\n\n## 1. Validate Customer Journeys Across Every Channel\n\nIn enterprise banking and mobile money, users move seamlessly between Mobile Apps (Android, iOS, HarmonyOS), Web portals, and USSD. Mapping test cases directly to end-to-end customer journeys exposes reconciliation and integration gaps early.\n\n- Pair Playwright UI regression checks with Postman API collections for every critical transaction endpoint.\n- Track actionable QA metrics—defect leakage, pass rate, test coverage, and MTTR—to guide go-live sign-off.\n- Include localization verification (Amharic and Afaan Oromo) as a first-class release criterion.\n\n## 2. Drive Clear Defect Triage & Root Cause Analysis\n\nA great bug report eliminates back-and-forth. Including exact environment details, API payloads, severity classification, and clear reproduction steps accelerates resolution across in-house and third-party vendor teams."
+  },
+  {
+    "slug": "why-i-moved-from-cra-to-nextjs",
+    "title": "Modernizing a Developer Portfolio: From Create React App to Next.js",
+    "excerpt": "Why migrating to Next.js App Router, TypeScript, and Tailwind CSS improves performance, SEO, and long-term maintainability.",
+    "date": "October 2026",
+    "readingTime": "4 min read",
+    "tags": ["Next.js", "TypeScript", "Web Performance"],
+    "status": "published",
+    "createdAt": "2026-10-12T10:00:00.000Z",
+    "markdown": "My original portfolio was built with Create React App, React Router, and custom SCSS. While it served me well, modern web standards have moved toward server-first rendering, built-in optimization, and cleaner design systems.\n\n## Key Improvements in the Rebuild\n\nMoving to Next.js App Router with TypeScript and Tailwind CSS unlocked several immediate benefits:\n\n- File-based routing and dynamic case-study pages (/projects/[slug]) without boilerplate.\n- Built-in SEO metadata, sitemap, and OpenGraph support out of the box.\n- Faster styling iteration and consistent dark/light theme tokens with Tailwind CSS.\n- A unified data layer so projects, experience, and articles stay easy to update."
+  },
+  {
+    "slug": "bridging-frontend-dev-and-qa",
+    "title": "Why Every Frontend Developer Benefits from a QA Mindset",
+    "excerpt": "Understanding regression testing, Playwright automation, and API contracts makes you a faster, more reliable web developer.",
+    "date": "September 2026",
+    "readingTime": "4 min read",
+    "tags": ["Frontend", "Engineering Culture", "Quality"],
+    "status": "published",
+    "createdAt": "2026-09-08T10:00:00.000Z",
+    "markdown": "Wearing both the Web Developer and Senior QA Engineer hats has shaped how I write every line of UI code. When you have spent years reproducing subtle bugs in production-bound apps, you naturally start designing defensively.\n\nBefore shipping a feature, I always ask: what happens on a slow network, an empty state, a narrow mobile viewport, or an unexpected API response? Answering those questions during development saves hours during testing."
+  }
+]
