@@ -289,12 +289,6 @@ export default function AdminPage() {
               {loggingIn ? "Signing in..." : "Unlock Studio"}
             </button>
           </form>
-
-          <p className="text-[11px] font-mono text-zinc-500 pt-2 border-t border-stone-200 dark:border-zinc-800">
-            Configure <code className="text-zinc-800 dark:text-zinc-200">ADMIN_PASSWORD</code> in{" "}
-            <code className="text-zinc-800 dark:text-zinc-200">.env.local</code> (default:{" "}
-            <code className="text-zinc-800 dark:text-zinc-200">abod-admin-2026</code>).
-          </p>
         </div>
       </div>
     );

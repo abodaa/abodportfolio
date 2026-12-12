@@ -106,7 +106,6 @@ export function Footer() {
 
         <div className="mt-10 pt-6 border-t border-stone-300/80 dark:border-zinc-800 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs text-zinc-500 dark:text-zinc-400">
           <p>© {new Date().getFullYear()} {siteConfig.name}. All rights reserved.</p>
-          <p className="font-mono">Next.js • TypeScript • Tailwind CSS</p>
         </div>
       </div>
     </footer>

@@ -123,10 +123,6 @@ export default function HomePage() {
               delay={0.08}
               className="lg:col-span-4 rounded-3xl border border-stone-300 dark:border-zinc-800 bg-white/90 dark:bg-[#121216]/95 p-5 flex flex-col justify-between relative"
             >
-              <div className="flex items-center justify-between text-[11px] font-mono text-zinc-400 mb-3">
-                <span>+ PORTRAIT</span>
-                <span>09°01&apos;N 38°44&apos;E</span>
-              </div>
               <div className="relative aspect-[4/4.3] w-full overflow-hidden rounded-2xl bg-stone-200 dark:bg-zinc-900 border border-stone-200 dark:border-zinc-800">
                 <Image
                   src="/images/profile.png"
