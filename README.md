@@ -1,70 +1,70 @@
-# Getting Started with Create React App
+# Abraham Bogale — Portfolio & Blog
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+Personal portfolio and technical blog for **Abraham Bogale**, Senior QA Engineer & Full-Stack Web Developer based in Addis Ababa, Ethiopia.
 
-## Available Scripts
+Built with **Next.js 15 (App Router)**, **TypeScript**, **Tailwind CSS v4**, **Framer Motion**, and **Lucide Icons**.
 
-In the project directory, you can run:
+---
 
-### `npm start`
+## Features
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+- **Bento Hero & Editorial Design**: Dark Obsidian / Warm Paper theme with Electric Lime & Forest Emerald accents, dark/light mode toggle (`next-themes`), and architectural grid layout.
+- **Quick Navigation (`Ctrl+K` / `Cmd+K`)**: Command palette for instant keyboard navigation across pages, resume, and theme switching.
+- **Pages Included**:
+  - `/` — Bento Hero, Enterprise QA Track Record, Featured Projects, Services, and Latest Field Notes
+  - `/about` — Engineering background, B.Sc. in Electrical & Computer Engineering (Hawassa University), certifications, and languages
+  - `/experience` (and `/skills`) — Interactive filterable timeline (Kifiya Financial Technology, Ablaze Labs, EagleLion System Technology / Dashen Bank Super App, Zare Innovations, Safaricom Ethiopia / M-PESA, Freelance) + skill categories
+  - `/projects` & `/projects/[slug]` — Filterable project showcase with dedicated case-study pages
+  - `/services` — QA Leadership & Automation, Full-Stack Web Development, UI/UX Redesigns, and CMS Solutions
+  - `/blog` & `/blog/[slug]` — Tag-filterable technical articles
+  - `/admin` — Password-protected Blog Publishing Studio (create, edit, preview, publish/unpublish, and delete posts)
+  - `/contact` — EmailJS-powered contact form and direct contact channels
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+---
 
-### `npm test`
+## Getting Started
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+### 1. Install dependencies
+```bash
+npm install
+```
 
-### `npm run build`
+### 2. Configure environment variables
+Create a `.env.local` file (see `.env.example`):
+```env
+ADMIN_PASSWORD=your-secure-admin-password
+```
+*(If omitted, `/admin` defaults to `abod-admin-2026` for local development.)*
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+### 3. Run the development server
+```bash
+npm run dev
+```
+Open [http://localhost:3000](http://localhost:3000) in your browser.
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+### 4. Production build
+```bash
+npm run build
+npm run start
+```
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+---
 
-### `npm run eject`
+## Deploying to Netlify
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+The repository includes [netlify.toml](netlify.toml) pre-configured for Next.js (`npm run build` / `.next`).
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+1. Push your repository to GitHub.
+2. In Netlify, import the repository from GitHub.
+3. Add `ADMIN_PASSWORD` under **Site configuration → Environment variables**.
+4. Deploy.
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+> **Note on `/admin` persistence:** Blog posts are currently stored in `data/blog-posts.json`. On serverless platforms like Netlify where the filesystem is read-only/ephemeral, seeded posts display normally, while live `/admin` publishing requires connecting `src/lib/blog-store.ts` to an external database (such as MongoDB Atlas or Netlify Blobs).
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+---
 
-## Learn More
+## Contact
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
-
-To learn React, check out the [React documentation](https://reactjs.org/).
-
-### Code Splitting
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
-
-### Analyzing the Bundle Size
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
-
-### Making a Progressive Web App
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
-
-### Advanced Configuration
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
-
-### Deployment
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+- **Email:** abreshrandom@gmail.com
+- **GitHub:** [github.com/abodaa](https://github.com/abodaa)
+- **LinkedIn:** [linkedin.com/in/abraham-bogale](https://www.linkedin.com/in/abraham-bogale)
