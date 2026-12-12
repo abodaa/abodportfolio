@@ -65,11 +65,11 @@ export interface BlogPost {
 }
 
 export const siteConfig = {
-  name: "Abraham Bogale",
+  name: "Abraham B.",
   brandName: "Abraham B.",
   handle: "abodaa",
   roleTitle: "Senior QA Engineer & Full-Stack Web Developer",
-  title: "Abraham Bogale — Senior QA Engineer & Full-Stack Web Developer",
+  title: "Abraham B. — Senior QA Engineer & Full-Stack Web Developer",
   tagline: "Senior QA Engineer & Web Developer from Ethiopia",
   location: "Addis Ababa, Ethiopia",
   email: "abreshrandom@gmail.com",
@@ -87,7 +87,7 @@ export const siteConfig = {
   heroBio:
     "Senior QA Engineer and Full-Stack Web Developer with a B.Sc. in Electrical & Computer Engineering from Hawassa University. From leading a 12-engineer QA team on the Dashen Bank Super App and spearheading M-PESA Ethiopia quality assurance to automating regression suites with Playwright & Postman and shipping MERN/Next.js apps.",
   aboutStory: [
-    "Hello! I'm Abraham Bogale, a Senior QA Engineer and Full-Stack Web Developer based in Addis Ababa, Ethiopia. With a B.Sc. in Electrical & Computer Engineering from Hawassa University, I bridge the gap between building modern web applications and ensuring enterprise-grade software reliability.",
+    "Hello! I'm Abraham B., a Senior QA Engineer and Full-Stack Web Developer based in Addis Ababa, Ethiopia. With a B.Sc. in Electrical & Computer Engineering from Hawassa University, I bridge the gap between building modern web applications and ensuring enterprise-grade software reliability.",
     "In Quality Assurance, I have led end-to-end testing for some of Ethiopia's largest digital finance platforms—including serving as Lead QA Engineer for Safaricom's M-PESA digital payments platform, Senior QA Engineer leading a 12-person QA team for the Dashen Bank Super App at EagleLion System Technology, and QA Engineer at Kifiya Financial Technology, Ablaze Labs, and Zare Innovations.",
     "On the development side, I've been building responsive web applications since 2018—from early CMS work (WordPress, Drupal, Magento) to full-stack MERN (MongoDB, Express.js, React, Node.js), Next.js, TypeScript, and CI/CD automation with GitHub Actions.",
   ],

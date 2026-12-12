@@ -7,7 +7,7 @@ import { FadeIn, SectionHeader } from "@/components/MotionPrimitives";
 export const metadata: Metadata = {
   title: "Services",
   description:
-    "QA leadership & test automation, full-stack web development, UI/UX redesigns, and CMS solutions by Abraham Bogale.",
+    "QA leadership & test automation, full-stack web development, UI/UX redesigns, and CMS solutions by Abraham B.",
 };
 
 const iconMap = {

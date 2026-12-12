@@ -84,7 +84,7 @@ export default function HomePage() {
                 <h1 className="text-4xl sm:text-6xl font-black tracking-tight text-zinc-900 dark:text-stone-50 leading-[1.02]">
                   ABRAHAM
                   <span className="block text-emerald-700 dark:text-lime-300">
-                    BOGALE.
+                    B.
                   </span>
                 </h1>
                 <p className="mt-5 text-base sm:text-lg text-zinc-600 dark:text-zinc-400 leading-relaxed max-w-2xl">
@@ -126,7 +126,7 @@ export default function HomePage() {
               <div className="relative aspect-[4/4.3] w-full overflow-hidden rounded-2xl bg-stone-200 dark:bg-zinc-900 border border-stone-200 dark:border-zinc-800">
                 <Image
                   src="/images/profile.png"
-                  alt="Abraham Bogale"
+                  alt="Abraham B."
                   fill
                   className="object-cover object-top"
                   priority

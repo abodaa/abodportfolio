@@ -1,6 +1,6 @@
-# Abraham Bogale — Portfolio & Blog
+# Abraham B. — Portfolio & Blog
 
-Personal portfolio and technical blog for **Abraham Bogale**, Senior QA Engineer & Full-Stack Web Developer based in Addis Ababa, Ethiopia.
+Personal portfolio and technical blog for **Abraham B.**, Senior QA Engineer & Full-Stack Web Developer based in Addis Ababa, Ethiopia.
 
 Built with **Next.js 15 (App Router)**, **TypeScript**, **Tailwind CSS v4**, **Framer Motion**, and **Lucide Icons**.
 

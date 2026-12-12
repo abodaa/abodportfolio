@@ -8,7 +8,7 @@ import { FadeIn, SectionHeader } from "@/components/MotionPrimitives";
 export const metadata: Metadata = {
   title: "About",
   description:
-    "Learn more about Abraham Bogale — B.Sc. in Electrical & Computer Engineering (Hawassa University), Senior QA Engineer, and Full-Stack Web Developer.",
+    "Learn more about Abraham B. — B.Sc. in Electrical & Computer Engineering (Hawassa University), Senior QA Engineer, and Full-Stack Web Developer.",
 };
 
 export default function AboutPage() {
@@ -58,7 +58,7 @@ export default function AboutPage() {
             <div className="relative aspect-[4/4.4] w-full overflow-hidden rounded-2xl bg-stone-200 dark:bg-zinc-900">
               <Image
                 src="/images/profile.png"
-                alt="Abraham Bogale"
+                alt="Abraham B."
                 fill
                 className="object-cover object-top"
               />

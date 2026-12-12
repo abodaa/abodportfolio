@@ -12,7 +12,7 @@ export const metadata: Metadata = {
   },
   description: siteConfig.heroBio,
   keywords: [
-    "Abraham Bogale",
+    "Abraham B.",
     "Web Developer Ethiopia",
     "QA Engineer",
     "MERN Stack Developer",
