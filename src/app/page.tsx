@@ -82,8 +82,8 @@ export default function HomePage() {
                   Senior QA Engineer &amp; Full-Stack Developer
                 </p>
                 <h1 className="text-4xl sm:text-6xl font-black tracking-tight text-zinc-900 dark:text-stone-50 leading-[1.02]">
-                  ABRAHAM
-                  <span className="block text-emerald-700 dark:text-lime-300">
+                  ABRAHAM{" "}
+                  <span className="text-emerald-700 dark:text-lime-300">
                     B.
                   </span>
                 </h1>
