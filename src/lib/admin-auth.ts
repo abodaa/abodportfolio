@@ -4,7 +4,11 @@ import { cookies } from "next/headers";
 export const ADMIN_COOKIE_NAME = "abod_admin_session";
 
 function getSecret(): string {
-  return process.env.ADMIN_PASSWORD || "abod-admin-2026";
+  const raw =
+    process.env.ADMIN_PASSWORD ||
+    process.env.abod_admin ||
+    "abod-admin-2026";
+  return raw.trim();
 }
 
 function signToken(payload: string): string {

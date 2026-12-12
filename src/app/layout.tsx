@@ -20,9 +20,6 @@ export const metadata: Metadata = {
     "M-PESA QA",
     "Addis Ababa",
   ],
-  icons: {
-    icon: "/favicon.ico",
-  },
 };
 
 export default function RootLayout({
